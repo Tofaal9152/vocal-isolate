@@ -2,6 +2,18 @@
 
 Vocal Isolate is an Android app that extracts vocals from a local audio file or a YouTube video. It uses the bundled UVR-MDX-NET-Voc_FT model with ONNX Runtime to separate vocals on the phone. Importing from YouTube uses yt-dlp and requires an internet connection.
 
+## Practical uses
+
+- **Play guitar along with the singer.** Play the isolated vocal through a speaker and accompany it with your own chords, strumming pattern, or fingerpicking arrangement.
+- **Practice singing and harmonies.** Listen closely to the singer's phrasing, entrances, and timing, then rehearse your part alongside the vocal.
+- **Make your own arrangement.** Bring the vocal into recording software and build an accompaniment with your own guitar, bass, keys, or drums.
+
+## Benefits
+
+- **Practice offline with local files.** Separate vocals from a song already on your phone without an internet connection.
+- **Keep the song's timing.** The vocal track follows the original timeline, so you can line up new parts with the singer's entrances and pauses.
+- **Export uncompressed audio.** The output is a 44.1 kHz stereo PCM WAV you can use in an audio editor or recording project.
+
 ## Use the app
 
 1. Tap **Choose audio file** or **Use YouTube link**.
